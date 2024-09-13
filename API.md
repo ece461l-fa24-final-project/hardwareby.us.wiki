@@ -1,5 +1,6 @@
-### Routes all prefixed with `/v1`
+**Routes all prefixed with `/api/v1`**
 
+# User Management
 `/auth/sign-in`
 - POST hashed userid and hashed password
   - returns an authentication token or failure (userid or password invalid)
@@ -12,6 +13,7 @@
 - POST hashed userid
   - returns success (userid valid) or failure (userid taken)
 
+# Project Management
 `/projects/list`
 - GET authentication token
   - returns JSON array of project objects or failure (no projects exist, auth failure)
@@ -22,6 +24,7 @@
 - PUT authentication token
   - success (project created) or failure (projectid invalid, auth failure)
 
+## Hardware Operations
 `/projects/[projectid]/[hwid]/capacity`
 - GET authentication token
   - returns JSON of hwid capacity or failure (hwid/projectid doesn't exist, auth failure)
