@@ -1,4 +1,4 @@
-The frontend is built with React, and the backend is built with Gleam. The production domain is hardwareby.us (
+The frontend is built with React, and the backend is built with Gleam.
 
 # Frontend
 The frontend uses [Vite](https://vitejs.dev/) for bundling, and React 19 for state management (with the compiler enabled).
